@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widgets>
+  <widget name="discwidget" label="427" icon="icons/sidemenu/disc.png">
+    <path>DiscWidget</path>
+  </widget>
+  <widget name="movieswidget" label="342" icon="icons/sidemenu/movies.png">
+    <path>MoviesWidget</path>
+  </widget>
+  <widget name="tvshowswidget" label="20343" icon="icons/sidemenu/tv.png">
+    <path>TVShowsWidget</path>
+  </widget>
+  <widget name="musicwidget" label="2" icon="icons/sidemenu/music.png">
+    <path>MusicWidget</path>
+  </widget>
+  <widget name="musicvideoswidget" label="20389" icon="icons/sidemenu/musicvideos.png">
+    <path>MusicVideosWidget</path>
+  </widget>
+  <widget name="livetvwidget" label="19020" icon="icons/sidemenu/livetv.png">
+    <path>LiveTVWidget</path>
+  </widget>
+  <widget name="radiowidget" label="19021" icon="icons/sidemenu/radio.png">
+    <path>RadioWidget</path>
+  </widget>
+  <widget name="gameswidget" label="15016" icon="icons/sidemenu/games.png">
+    <path>GamesWidget</path>
+  </widget>
+  <widget name="addonswidget" label="24001" icon="icons/sidemenu/addons.png">
+    <path>AddonsWidget</path>
+  </widget>
+  <widget name="pictureswidget" label="1" icon="icons/sidemenu/pictures.png">
+    <path>PicturesWidget</path>
+  </widget>
+  <widget name="videowidget" label="3" icon="icons/sidemenu/videos.png">
+    <path>VideoWidget</path>
+  </widget>
+  <widget name="favoriteswidget" label="10134" icon="icons/sidemenu/favourites.png">
+    <path>FavoritesWidget</path>
+  </widget>
+  <widget name="weatherwidget" label="8" icon="icons/sidemenu/weather.png">
+    <path>WeatherWidget</path>
+  </widget>
+  <widget name="personalwidgetlist" label="31366" icon="icons/PersonalList.png">
+    <path>PersonalWidgetList</path>
+  </widget>
+  <widget name="personalwidgetpanel" label="31405" icon="icons/PersonalPanel.png">
+    <path>PersonalWidgetPanel</path>
+  </widget>
+</widgets>

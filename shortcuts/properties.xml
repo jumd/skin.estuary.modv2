@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<properties>
+  <buttons suffix="true"/>
+  <fallbacks>
+    <fallback property="widgetAspect.1"/>
+    <fallback property="widgetAspect.2"/>
+    <fallback property="widgetAspect.3"/>
+    <fallback property="widgetAspect.4"/>
+    <fallback property="widgetAspect.5"/>
+    <fallback property="widgetAspect.6"/>
+    <fallback property="widgetAspect.7"/>
+    <fallback property="widgetAspect.8"/>
+    <fallback property="widgetAspect.9"/>
+    <fallback property="widgetSortBy.1"/>
+    <fallback property="widgetSortBy.2"/>
+    <fallback property="widgetSortBy.3"/>
+    <fallback property="widgetSortBy.4"/>
+    <fallback property="widgetSortBy.5"/>
+    <fallback property="widgetSortBy.6"/>
+    <fallback property="widgetSortBy.7"/>
+    <fallback property="widgetSortBy.8"/>
+    <fallback property="widgetSortBy.9"/>
+    <fallback property="widgetSortDirection.1"/>
+    <fallback property="widgetSortDirection.2"/>
+    <fallback property="widgetSortDirection.3"/>
+    <fallback property="widgetSortDirection.4"/>
+    <fallback property="widgetSortDirection.5"/>
+    <fallback property="widgetSortDirection.6"/>
+    <fallback property="widgetSortDirection.7"/>
+    <fallback property="widgetSortDirection.8"/>
+    <fallback property="widgetSortDirection.9"/>
+    <fallback property="ParentalControl"/>
+  </fallbacks>
+  <property name="widgetAspect.1" type="options">
+    <options>
+      <option value="$LOCALIZE[31338]" label="$LOCALIZE[31338]"/>
+      <option value="$LOCALIZE[31339]" label="$LOCALIZE[31339]"/>
+      <option value="$LOCALIZE[31321]" label="$LOCALIZE[31321]"/>
+      <option value="$LOCALIZE[31340]" label="$LOCALIZE[31340]"/>
+      <option value="$LOCALIZE[31410]" label="$LOCALIZE[31410]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+    </options>
+  </property>
+  <property name="widgetAspect.2" type="options">
+    <options>
+      <option value="$LOCALIZE[31338]" label="$LOCALIZE[31338]"/>
+      <option value="$LOCALIZE[31339]" label="$LOCALIZE[31339]"/>
+      <option value="$LOCALIZE[31321]" label="$LOCALIZE[31321]"/>
+      <option value="$LOCALIZE[31340]" label="$LOCALIZE[31340]"/>
+      <option value="$LOCALIZE[31410]" label="$LOCALIZE[31410]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+    </options>
+  </property>
+  <property name="widgetAspect.3" type="options">
+    <options>
+      <option value="$LOCALIZE[31338]" label="$LOCALIZE[31338]"/>
+      <option value="$LOCALIZE[31339]" label="$LOCALIZE[31339]"/>
+      <option value="$LOCALIZE[31321]" label="$LOCALIZE[31321]"/>
+      <option value="$LOCALIZE[31340]" label="$LOCALIZE[31340]"/>
+      <option value="$LOCALIZE[31410]" label="$LOCALIZE[31410]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+    </options>
+  </property>
+  <property name="widgetAspect.4" type="options">
+    <options>
+      <option value="$LOCALIZE[31338]" label="$LOCALIZE[31338]"/>
+      <option value="$LOCALIZE[31339]" label="$LOCALIZE[31339]"/>
+      <option value="$LOCALIZE[31321]" label="$LOCALIZE[31321]"/>
+      <option value="$LOCALIZE[31340]" label="$LOCALIZE[31340]"/>
+      <option value="$LOCALIZE[31410]" label="$LOCALIZE[31410]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+    </options>
+  </property>
+  <property name="widgetAspect.5" type="options">
+    <options>
+      <option value="$LOCALIZE[31338]" label="$LOCALIZE[31338]"/>
+      <option value="$LOCALIZE[31339]" label="$LOCALIZE[31339]"/>
+      <option value="$LOCALIZE[31321]" label="$LOCALIZE[31321]"/>
+      <option value="$LOCALIZE[31340]" label="$LOCALIZE[31340]"/>
+      <option value="$LOCALIZE[31410]" label="$LOCALIZE[31410]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+    </options>
+  </property>
+  <property name="widgetAspect.6" type="options">
+    <options>
+      <option value="$LOCALIZE[31338]" label="$LOCALIZE[31338]"/>
+      <option value="$LOCALIZE[31339]" label="$LOCALIZE[31339]"/>
+      <option value="$LOCALIZE[31321]" label="$LOCALIZE[31321]"/>
+      <option value="$LOCALIZE[31340]" label="$LOCALIZE[31340]"/>
+      <option value="$LOCALIZE[31410]" label="$LOCALIZE[31410]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+    </options>
+  </property>
+  <property name="widgetAspect.7" type="options">
+    <options>
+      <option value="$LOCALIZE[31338]" label="$LOCALIZE[31338]"/>
+      <option value="$LOCALIZE[31339]" label="$LOCALIZE[31339]"/>
+      <option value="$LOCALIZE[31321]" label="$LOCALIZE[31321]"/>
+      <option value="$LOCALIZE[31340]" label="$LOCALIZE[31340]"/>
+      <option value="$LOCALIZE[31410]" label="$LOCALIZE[31410]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+    </options>
+  </property>
+  <property name="widgetAspect.8" type="options">
+    <options>
+      <option value="$LOCALIZE[31338]" label="$LOCALIZE[31338]"/>
+      <option value="$LOCALIZE[31339]" label="$LOCALIZE[31339]"/>
+      <option value="$LOCALIZE[31321]" label="$LOCALIZE[31321]"/>
+      <option value="$LOCALIZE[31340]" label="$LOCALIZE[31340]"/>
+      <option value="$LOCALIZE[31410]" label="$LOCALIZE[31410]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+    </options>
+  </property>
+  <property name="widgetAspect.9" type="options">
+    <options>
+      <option value="$LOCALIZE[31403]" label="$LOCALIZE[31403]"/>
+      <option value="$LOCALIZE[31406]" label="$LOCALIZE[31406]"/>
+      <option value="$LOCALIZE[31407]" label="$LOCALIZE[31407]"/>
+      <option value="$LOCALIZE[31408]" label="$LOCALIZE[31408]"/>
+      <option value="$LOCALIZE[31409]" label="$LOCALIZE[31409]"/>
+      <option value="$LOCALIZE[31411]" label="$LOCALIZE[31411]"/>
+      <option value="$LOCALIZE[31466]" label="$LOCALIZE[31466]"/>
+    </options>
+  </property>
+  <property name="widgetSortBy.1" type="options">
+    <options>
+      <option value="$LOCALIZE[551]" label="$LOCALIZE[551]"/>
+      <option value="$LOCALIZE[562]" label="$LOCALIZE[562]"/>
+      <option value="$LOCALIZE[563]" label="$LOCALIZE[563]"/>
+      <option value="$LOCALIZE[180]" label="$LOCALIZE[180]"/>
+      <option value="$LOCALIZE[570]" label="$LOCALIZE[570]"/>
+      <option value="$LOCALIZE[567]" label="$LOCALIZE[567]"/>
+      <option value="$LOCALIZE[568]" label="$LOCALIZE[568]"/>
+      <option value="$LOCALIZE[12012]" label="$LOCALIZE[12012]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+      <option value="$LOCALIZE[590]" label="$LOCALIZE[590]"/>
+    </options>
+  </property>
+  <property name="widgetSortBy.2" type="options">
+    <options>
+      <option value="$LOCALIZE[551]" label="$LOCALIZE[551]"/>
+      <option value="$LOCALIZE[562]" label="$LOCALIZE[562]"/>
+      <option value="$LOCALIZE[563]" label="$LOCALIZE[563]"/>
+      <option value="$LOCALIZE[180]" label="$LOCALIZE[180]"/>
+      <option value="$LOCALIZE[570]" label="$LOCALIZE[570]"/>
+      <option value="$LOCALIZE[567]" label="$LOCALIZE[567]"/>
+      <option value="$LOCALIZE[568]" label="$LOCALIZE[568]"/>
+      <option value="$LOCALIZE[12012]" label="$LOCALIZE[12012]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+      <option value="$LOCALIZE[590]" label="$LOCALIZE[590]"/>
+    </options>
+  </property>
+  <property name="widgetSortBy.3" type="options">
+    <options>
+      <option value="$LOCALIZE[551]" label="$LOCALIZE[551]"/>
+      <option value="$LOCALIZE[562]" label="$LOCALIZE[562]"/>
+      <option value="$LOCALIZE[563]" label="$LOCALIZE[563]"/>
+      <option value="$LOCALIZE[180]" label="$LOCALIZE[180]"/>
+      <option value="$LOCALIZE[570]" label="$LOCALIZE[570]"/>
+      <option value="$LOCALIZE[567]" label="$LOCALIZE[567]"/>
+      <option value="$LOCALIZE[568]" label="$LOCALIZE[568]"/>
+      <option value="$LOCALIZE[12012]" label="$LOCALIZE[12012]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+      <option value="$LOCALIZE[590]" label="$LOCALIZE[590]"/>
+    </options>
+  </property>
+  <property name="widgetSortBy.4" type="options">
+    <options>
+      <option value="$LOCALIZE[551]" label="$LOCALIZE[551]"/>
+      <option value="$LOCALIZE[562]" label="$LOCALIZE[562]"/>
+      <option value="$LOCALIZE[563]" label="$LOCALIZE[563]"/>
+      <option value="$LOCALIZE[180]" label="$LOCALIZE[180]"/>
+      <option value="$LOCALIZE[570]" label="$LOCALIZE[570]"/>
+      <option value="$LOCALIZE[567]" label="$LOCALIZE[567]"/>
+      <option value="$LOCALIZE[568]" label="$LOCALIZE[568]"/>
+      <option value="$LOCALIZE[12012]" label="$LOCALIZE[12012]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+      <option value="$LOCALIZE[590]" label="$LOCALIZE[590]"/>
+    </options>
+  </property>
+  <property name="widgetSortBy.5" type="options">
+    <options>
+      <option value="$LOCALIZE[551]" label="$LOCALIZE[551]"/>
+      <option value="$LOCALIZE[562]" label="$LOCALIZE[562]"/>
+      <option value="$LOCALIZE[563]" label="$LOCALIZE[563]"/>
+      <option value="$LOCALIZE[180]" label="$LOCALIZE[180]"/>
+      <option value="$LOCALIZE[570]" label="$LOCALIZE[570]"/>
+      <option value="$LOCALIZE[567]" label="$LOCALIZE[567]"/>
+      <option value="$LOCALIZE[568]" label="$LOCALIZE[568]"/>
+      <option value="$LOCALIZE[12012]" label="$LOCALIZE[12012]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+      <option value="$LOCALIZE[590]" label="$LOCALIZE[590]"/>
+    </options>
+  </property>
+  <property name="widgetSortBy.6" type="options">
+    <options>
+      <option value="$LOCALIZE[551]" label="$LOCALIZE[551]"/>
+      <option value="$LOCALIZE[562]" label="$LOCALIZE[562]"/>
+      <option value="$LOCALIZE[563]" label="$LOCALIZE[563]"/>
+      <option value="$LOCALIZE[180]" label="$LOCALIZE[180]"/>
+      <option value="$LOCALIZE[570]" label="$LOCALIZE[570]"/>
+      <option value="$LOCALIZE[567]" label="$LOCALIZE[567]"/>
+      <option value="$LOCALIZE[568]" label="$LOCALIZE[568]"/>
+      <option value="$LOCALIZE[12012]" label="$LOCALIZE[12012]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+      <option value="$LOCALIZE[590]" label="$LOCALIZE[590]"/>
+    </options>
+  </property>
+  <property name="widgetSortBy.7" type="options">
+    <options>
+      <option value="$LOCALIZE[551]" label="$LOCALIZE[551]"/>
+      <option value="$LOCALIZE[562]" label="$LOCALIZE[562]"/>
+      <option value="$LOCALIZE[563]" label="$LOCALIZE[563]"/>
+      <option value="$LOCALIZE[180]" label="$LOCALIZE[180]"/>
+      <option value="$LOCALIZE[570]" label="$LOCALIZE[570]"/>
+      <option value="$LOCALIZE[567]" label="$LOCALIZE[567]"/>
+      <option value="$LOCALIZE[568]" label="$LOCALIZE[568]"/>
+      <option value="$LOCALIZE[12012]" label="$LOCALIZE[12012]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+      <option value="$LOCALIZE[590]" label="$LOCALIZE[590]"/>
+    </options>
+  </property>
+  <property name="widgetSortBy.8" type="options">
+    <options>
+      <option value="$LOCALIZE[551]" label="$LOCALIZE[551]"/>
+      <option value="$LOCALIZE[562]" label="$LOCALIZE[562]"/>
+      <option value="$LOCALIZE[563]" label="$LOCALIZE[563]"/>
+      <option value="$LOCALIZE[180]" label="$LOCALIZE[180]"/>
+      <option value="$LOCALIZE[570]" label="$LOCALIZE[570]"/>
+      <option value="$LOCALIZE[567]" label="$LOCALIZE[567]"/>
+      <option value="$LOCALIZE[568]" label="$LOCALIZE[568]"/>
+      <option value="$LOCALIZE[12012]" label="$LOCALIZE[12012]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+      <option value="$LOCALIZE[590]" label="$LOCALIZE[590]"/>
+    </options>
+  </property>
+  <property name="widgetSortBy.9" type="options">
+    <options>
+      <option value="$LOCALIZE[551]" label="$LOCALIZE[551]"/>
+      <option value="$LOCALIZE[562]" label="$LOCALIZE[562]"/>
+      <option value="$LOCALIZE[563]" label="$LOCALIZE[563]"/>
+      <option value="$LOCALIZE[180]" label="$LOCALIZE[180]"/>
+      <option value="$LOCALIZE[570]" label="$LOCALIZE[570]"/>
+      <option value="$LOCALIZE[567]" label="$LOCALIZE[567]"/>
+      <option value="$LOCALIZE[568]" label="$LOCALIZE[568]"/>
+      <option value="$LOCALIZE[12012]" label="$LOCALIZE[12012]"/>
+      <option value="$LOCALIZE[135]" label="$LOCALIZE[135]"/>
+      <option value="$LOCALIZE[590]" label="$LOCALIZE[590]"/>
+    </options>
+  </property>
+  <property name="widgetSortDirection.1" type="options">
+    <options>
+      <option value="$LOCALIZE[584]" label="$LOCALIZE[584]"/>
+      <option value="$LOCALIZE[585]" label="$LOCALIZE[585]"/>
+    </options>
+  </property>
+  <property name="widgetSortDirection.2" type="options">
+    <options>
+      <option value="$LOCALIZE[584]" label="$LOCALIZE[584]"/>
+      <option value="$LOCALIZE[585]" label="$LOCALIZE[585]"/>
+    </options>
+  </property>
+  <property name="widgetSortDirection.3" type="options">
+    <options>
+      <option value="$LOCALIZE[584]" label="$LOCALIZE[584]"/>
+      <option value="$LOCALIZE[585]" label="$LOCALIZE[585]"/>
+    </options>
+  </property>
+  <property name="widgetSortDirection.4" type="options">
+    <options>
+      <option value="$LOCALIZE[584]" label="$LOCALIZE[584]"/>
+      <option value="$LOCALIZE[585]" label="$LOCALIZE[585]"/>
+    </options>
+  </property>
+  <property name="widgetSortDirection.5" type="options">
+    <options>
+      <option value="$LOCALIZE[584]" label="$LOCALIZE[584]"/>
+      <option value="$LOCALIZE[585]" label="$LOCALIZE[585]"/>
+    </options>
+  </property>
+  <property name="widgetSortDirection.6" type="options">
+    <options>
+      <option value="$LOCALIZE[584]" label="$LOCALIZE[584]"/>
+      <option value="$LOCALIZE[585]" label="$LOCALIZE[585]"/>
+    </options>
+  </property>
+  <property name="widgetSortDirection.7" type="options">
+    <options>
+      <option value="$LOCALIZE[584]" label="$LOCALIZE[584]"/>
+      <option value="$LOCALIZE[585]" label="$LOCALIZE[585]"/>
+    </options>
+  </property>
+  <property name="widgetSortDirection.8" type="options">
+    <options>
+      <option value="$LOCALIZE[584]" label="$LOCALIZE[584]"/>
+      <option value="$LOCALIZE[585]" label="$LOCALIZE[585]"/>
+    </options>
+  </property>
+  <property name="widgetSortDirection.9" type="options">
+    <options>
+      <option value="$LOCALIZE[584]" label="$LOCALIZE[584]"/>
+      <option value="$LOCALIZE[585]" label="$LOCALIZE[585]"/>
+    </options>
+  </property>
+  <property name="ParentalControl" type="options">
+    <options>
+      <option value="No" label="$LOCALIZE[106]"/>
+      <option value="Yes" label="$LOCALIZE[107]"/>
+    </options>
+  </property>
+</properties>

@@ -185,20 +185,20 @@
 					<include>DefaultSettingButton</include>
 					<label>$ADDON[script.skinshortcuts 32045]</label>
 					<label2>$VAR[Label_SkinSetting_Backgrounds]</label2>
-					<visible>String.IsEqual(Window.Property(groupname),mainmenu)</visible>
+					<visible>String.IsEqual(Window.Property(menuname),mainmenu)</visible>
 				</control>
 				<control type="button" id="405">
                    <description>Edit submenu</description>
                    <include>DefaultSettingButton</include>
                    <label>$LOCALIZE[31426]</label>
-                   <visible>String.IsEqual(Window.Property(groupname),mainmenu)</visible>
+                   <visible>String.IsEqual(Window.Property(menuname),mainmenu)</visible>
                    <visible>!String.IsEqual(Container(211).ListItem.Property(defaultID),libreelec) + !String.IsEqual(Container(211).ListItem.Property(widget),PicturesWidget) + !String.IsEqual(Container(211).ListItem.Property(widget),GamesWidget) + !String.IsEqual(Container(211).ListItem.Property(widget),FavoritesWidget) + !String.IsEqual(Container(211).ListItem.Property(widget),WeatherWidget)</visible>
                 </control>
                 <control type="radiobutton" id="3129">
                     <label>  ∟$LOCALIZE[31132]</label>
                     <include>DefaultSettingButton</include>
                     <selected>!String.IsEmpty(Container(211).ListItem.Property(HideSubMenu))</selected>
-                    <visible>String.IsEqual(Window.Property(groupname),mainmenu)</visible>
+                    <visible>String.IsEqual(Window.Property(menuname),mainmenu)</visible>
                     <visible>String.IsEqual(Container(211).ListItem.Property(widget),PersonalWidgetList) | String.IsEqual(Container(211).ListItem.Property(widget),PersonalWidgetPanel)</visible>
                 </control>
 				<control type="button" id="312">
@@ -222,7 +222,7 @@
 					<onclick>Skin.Reset(widgetAnimation9)</onclick>
 					<onclick>SetProperty(WidgetVisibility,True,home)</onclick>
 					<onclick>SendClick(312)</onclick>
-					<visible>String.IsEqual(Window.Property(groupname),mainmenu)</visible>
+					<visible>String.IsEqual(Window.Property(menuname),mainmenu)</visible>
 					<visible>!String.IsEqual(Container(211).ListItem.Property(defaultID),libreelec)</visible>
 				</control>
 				<control type="button" id="10006">
@@ -287,7 +287,7 @@
 					<onclick>ClearProperty(WidgetVisibility,home)</onclick>
 					<onclick>SetProperty(widgetID,1)</onclick>
 					<onclick>SendClick(312)</onclick>
-					<visible>String.IsEqual(Window.Property(groupname),mainmenu)</visible>
+					<visible>String.IsEqual(Window.Property(menuname),mainmenu)</visible>
 					<visible>String.IsEqual(Container(211).ListItem.Property(widget),PersonalWidgetList)</visible>
 				</control>
 				<control type="button" id="14751">
@@ -316,7 +316,7 @@
 					<onclick>ClearProperty(WidgetVisibility,home)</onclick>
 					<onclick>SetProperty(widgetID,2)</onclick>
 					<onclick>SendClick(312)</onclick>
-					<visible>String.IsEqual(Window.Property(groupname),mainmenu)</visible>
+					<visible>String.IsEqual(Window.Property(menuname),mainmenu)</visible>
 					<visible>String.IsEqual(Container(211).ListItem.Property(widget),PersonalWidgetList)</visible>
 				</control>
 				<control type="button" id="14761">
@@ -345,7 +345,7 @@
 					<onclick>ClearProperty(WidgetVisibility,home)</onclick>
 					<onclick>SetProperty(widgetID,3)</onclick>
 					<onclick>SendClick(312)</onclick>
-					<visible>String.IsEqual(Window.Property(groupname),mainmenu)</visible>
+					<visible>String.IsEqual(Window.Property(menuname),mainmenu)</visible>
 					<visible>String.IsEqual(Container(211).ListItem.Property(widget),PersonalWidgetList)</visible>
 				</control>
 				<control type="button" id="14771">
@@ -374,7 +374,7 @@
 					<onclick>ClearProperty(WidgetVisibility,home)</onclick>
 					<onclick>SetProperty(widgetID,4)</onclick>
 					<onclick>SendClick(312)</onclick>
-					<visible>String.IsEqual(Window.Property(groupname),mainmenu)</visible>
+					<visible>String.IsEqual(Window.Property(menuname),mainmenu)</visible>
 					<visible>String.IsEqual(Container(211).ListItem.Property(widget),PersonalWidgetList)</visible>
 				</control>
 				<control type="button" id="14781">
@@ -403,7 +403,7 @@
 					<onclick>ClearProperty(WidgetVisibility,home)</onclick>
 					<onclick>SetProperty(widgetID,5)</onclick>
 					<onclick>SendClick(312)</onclick>
-					<visible>String.IsEqual(Window.Property(groupname),mainmenu)</visible>
+					<visible>String.IsEqual(Window.Property(menuname),mainmenu)</visible>
 					<visible>String.IsEqual(Container(211).ListItem.Property(widget),PersonalWidgetList)</visible>
 				</control>
 				<control type="button" id="14791">
@@ -432,7 +432,7 @@
 					<onclick>ClearProperty(WidgetVisibility,home)</onclick>
 					<onclick>SetProperty(widgetID,6)</onclick>
 					<onclick>SendClick(312)</onclick>
-					<visible>String.IsEqual(Window.Property(groupname),mainmenu)</visible>
+					<visible>String.IsEqual(Window.Property(menuname),mainmenu)</visible>
 					<visible>String.IsEqual(Container(211).ListItem.Property(widget),PersonalWidgetList)</visible>
 				</control>
 				<control type="button" id="14801">
@@ -461,7 +461,7 @@
 					<onclick>ClearProperty(WidgetVisibility,home)</onclick>
 					<onclick>SetProperty(widgetID,7)</onclick>
 					<onclick>SendClick(312)</onclick>
-					<visible>String.IsEqual(Window.Property(groupname),mainmenu)</visible>
+					<visible>String.IsEqual(Window.Property(menuname),mainmenu)</visible>
 					<visible>String.IsEqual(Container(211).ListItem.Property(widget),PersonalWidgetList)</visible>
 				</control>
 				<control type="button" id="14811">
@@ -490,7 +490,7 @@
 					<onclick>ClearProperty(WidgetVisibility,home)</onclick>
 					<onclick>SetProperty(widgetID,8)</onclick>
 					<onclick>SendClick(312)</onclick>
-					<visible>String.IsEqual(Window.Property(groupname),mainmenu)</visible>
+					<visible>String.IsEqual(Window.Property(menuname),mainmenu)</visible>
 					<visible>String.IsEqual(Container(211).ListItem.Property(widget),PersonalWidgetList)</visible>
 				</control>
 				<control type="button" id="14821">
@@ -519,7 +519,7 @@
 					<onclick>ClearProperty(WidgetVisibility,home)</onclick>
 					<onclick>SetProperty(widgetID,9)</onclick>
 					<onclick>SendClick(312)</onclick>
-					<visible>String.IsEqual(Window.Property(groupname),mainmenu)</visible>
+					<visible>String.IsEqual(Window.Property(menuname),mainmenu)</visible>
 					<visible>String.IsEqual(Container(211).ListItem.Property(widget),PersonalWidgetPanel)</visible>
 				</control>
 				<control type="button" id="14831">

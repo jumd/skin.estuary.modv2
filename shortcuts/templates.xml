@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates>
+  <expressions>
+    <expression name="HasWidget">widgetPath</expression>
+  </expressions>
+  <presets>
+    <preset name="WidgetDimensions">
+      <values condition="widgetArt=Poster" width="200" height="300"/>
+      <values condition="widgetArt=Landscape" width="356" height="200"/>
+      <values width="200" height="200"/>
+    </preset>
+  </presets>
+  <propertyGroups>
+    <propertyGroup name="widgetProps">
+      <property name="path" from="widgetPath"/>
+      <property name="target" from="widgetTarget"/>
+      <preset content="WidgetDimensions"/>
+    </propertyGroup>
+  </propertyGroups>
+  <templates>
+    <template name="WidgetPanel" condition="HasWidget">
+      <include src="Template.WidgetPanel.xml"/>
+    </template>
+  </templates>
+</templates>

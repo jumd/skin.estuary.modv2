@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<backgrounds>
+  <background name="smartshortcuts" label="smartshortcuts" type="static">
+    <path>||BROWSE||special://skin/extras/home-images</path>
+  </background>
+</backgrounds>

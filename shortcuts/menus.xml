@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menus>
+  
+  
+  <menu name="mainmenu" container="9000">
+    
+    
+    <allow widgets="true" backgrounds="true" submenus="true"/>
+    
+    
+    <defaults widget="default-widget" background="default-bg">
+      
+      
+      <action when="before">Dialog.Close(all,true)</action>
+      
+      
+      <property name="widgetStyle">Panel</property>
+      
+    
+    </defaults>
+    
+    
+    <item name="disc">
+      
+      
+      <action>ActivateWindow(Videos,Addons,return)</action>
+      
+      
+      <label>Disc</label>
+      
+    
+    </item>
+    
+    
+    <item name="movies">
+      
+      
+      <action>ActivateWindow(MusicLibrary,Addons,return)</action>
+      
+      
+      <label>Movies</label>
+      
+    
+    </item>
+    
+    
+    <item name="movies_2">
+      
+      
+      <action>ActivateWindow(Programs,Addons,return)</action>
+      
+      
+      <label>Movies</label>
+      
+    
+    </item>
+    
+    
+    <item name="movies_3">
+      
+      
+      <action>ActivateWindow(Programs,androidapp://sources/apps,return)</action>
+      
+      
+      <label>Movies</label>
+      
+    
+    </item>
+    
+    
+    <item name="tvshows">
+      
+      
+      <action>ActivateWindow(Videos,Addons,return)</action>
+      
+      
+      <label>Tvshows</label>
+      
+    
+    </item>
+    
+    
+    <item name="tvshows_2">
+      
+      
+      <action>ActivateWindow(MusicLibrary,Addons,return)</action>
+      
+      
+      <label>Tvshows</label>
+      
+    
+    </item>
+    
+    
+    <item name="tvshows_3">
+      
+      
+      <action>ActivateWindow(Pictures,Addons,return)</action>
+      
+      
+      <label>Tvshows</label>
+      
+    
+    </item>
+    
+    
+    <item name="music">
+      
+      
+      <action>ActivateWindow(favouritesbrowser)</action>
+      
+      
+      <label>Music</label>
+      
+    
+    </item>
+    
+    
+    <item name="music_2">
+      
+      
+      <action>ReloadSkin()</action>
+      
+      
+      <label>Music</label>
+      
+    
+    </item>
+    
+    
+    <item name="music_3">
+      
+      
+      <action>DiscWidget</action>
+      
+      
+      <label>Music</label>
+      
+    
+    </item>
+    
+    
+    <item name="musicvideos">
+      
+      
+      <action>MoviesWidget</action>
+      
+      
+      <label>Musicvideos</label>
+      
+    
+    </item>
+    
+    
+    <item name="musicvideos_2">
+      
+      
+      <action>TVShowsWidget</action>
+      
+      
+      <label>Musicvideos</label>
+      
+    
+    </item>
+    
+    
+    <item name="musicvideos_3">
+      
+      
+      <action>MusicWidget</action>
+      
+      
+      <label>Musicvideos</label>
+      
+    
+    </item>
+    
+    
+    <item name="livetv">
+      
+      
+      <action>MusicVideosWidget</action>
+      
+      
+      <label>Livetv</label>
+      
+    
+    </item>
+    
+    
+    <item name="radio">
+      
+      
+      <action>LiveTVWidget</action>
+      
+      
+      <label>Radio</label>
+      
+    
+    </item>
+    
+    
+    <item name="games">
+      
+      
+      <action>RadioWidget</action>
+      
+      
+      <label>Games</label>
+      
+    
+    </item>
+    
+    
+    <item name="addons">
+      
+      
+      <action>GamesWidget</action>
+      
+      
+      <label>Addons</label>
+      
+    
+    </item>
+    
+    
+    <item name="pictures">
+      
+      
+      <action>AddonsWidget</action>
+      
+      
+      <label>Pictures</label>
+      
+    
+    </item>
+    
+    
+    <item name="video">
+      
+      
+      <action>PicturesWidget</action>
+      
+      
+      <label>Video</label>
+      
+    
+    </item>
+    
+    
+    <item name="favorites">
+      
+      
+      <action>VideoWidget</action>
+      
+      
+      <label>Favorites</label>
+      
+    
+    </item>
+    
+    
+    <item name="weather">
+      
+      
+      <action>FavoritesWidget</action>
+      
+      
+      <label>Weather</label>
+      
+    
+    </item>
+    
+    
+    <item name="weather_2">
+      
+      
+      <action>WeatherWidget</action>
+      
+      
+      <label>Weather</label>
+      
+    
+    </item>
+    
+    
+    <item name="libreelec">
+      
+      
+      <action>PersonalWidgetList</action>
+      
+      
+      <label>Libreelec</label>
+      
+    
+    </item>
+    
+    
+    <item name="coreelec">
+      
+      
+      <action>PersonalWidgetPanel</action>
+      
+      
+      <label>Coreelec</label>
+      
+    
+    </item>
+    
+    
+    <item name="addons_2">
+      
+      
+      <action>addons://sources/executable</action>
+      
+      
+      <label>Addons</label>
+      
+    
+    </item>
+    
+    
+    <item name="androidapp">
+      
+      
+      <action>androidapp://sources/apps</action>
+      
+      
+      <label>Androidapp</label>
+      
+    
+    </item>
+    
+    
+    <item name="addons_3">
+      
+      
+      <action>addons://sources/video</action>
+      
+      
+      <label>Addons</label>
+      
+    
+    </item>
+    
+    
+    <item name="addons_4">
+      
+      
+      <action>addons://sources/audio</action>
+      
+      
+      <label>Addons</label>
+      
+    
+    </item>
+    
+    
+    <item name="addons_5">
+      
+      
+      <action>addons://sources/image</action>
+      
+      
+      <label>Addons</label>
+      
+    
+    </item>
+    
+  
+  </menu>
+  
+
+</menus>
